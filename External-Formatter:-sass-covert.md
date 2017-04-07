@@ -3,9 +3,10 @@
   `gem install sass`
 3. [Update](https://github.com/brackets-beautify/brackets-beautify#installation) Brackets Beautify to the latest version or at least [2.2.0](https://github.com/brackets-beautify/brackets-beautify/releases/tag/v2.2.0) when the support for external formatters was added.
 4. Add the external formatter and configure the languages in the [Brackets preferences](https://github.com/adobe/brackets/wiki/How-to-Use-Brackets#preferences).  
+
   Note, that the list of languages has to contain the [original list](https://github.com/brackets-beautify/brackets-beautify#configure-languages).
 
-    ```json
+  ```json
   {
       "bb.beautify.beautifiers": {
           "sass-convert-scss": {
@@ -31,5 +32,6 @@
           "xml": "html"
       }
   }
-    ```
+```
+
 6. Reload Brackets to use the updated preferences.
