@@ -7,7 +7,7 @@
 5. Add the external formatter and configure the language in the [Brackets preferences](https://github.com/adobe/brackets/wiki/How-to-Use-Brackets#preferences).  
   Note, that the list of languages has to contain the [original list](https://github.com/brackets-beautify/brackets-beautify#configure-languages).
 
-    ```json
+  ```json
   {
       "bb.beautify.beautifiers": {
           "tsfmt": {
@@ -30,5 +30,5 @@
           "typescript": "tsfmt"
       }
   }
-    ```
+  ```
 6. Reload Brackets to use the updated preferences.
