@@ -32,9 +32,3 @@
   }
   ```
 6. Reload Brackets to use the updated preferences.
-
----
-
-Note, on macOS there can be an [issue](https://github.com/brackets-beautify/brackets-beautify/issues/230#issuecomment-340576577) with the `tsfmt` command not being in your `$PATH` unless you launch Brackets from the command line. You can make that possible by using `File -> Install Command Line Shortcut`:
-
-![Brackets - Install Command Line Shortcut](https://user-images.githubusercontent.com/325543/32203770-6a244946-bdb3-11e7-80f5-09d57dcdd737.png)
